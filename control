@@ -1,0 +1,9 @@
+Package: com.supremeinspirit.customnotis
+Name: CustomNotis
+Version: @VERSION@
+Architecture: iphoneos-arm64
+Description: Per-app notification sounds, time frames, mute bypass, DND per app, vibration and LED flash; blocked words and contacts, fake notifications and snooze.
+Maintainer: supremeinspirit
+Author: supremeinspirit
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader, com.opa334.altlist

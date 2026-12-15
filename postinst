@@ -1,0 +1,5 @@
+#!/var/jb/bin/sh
+# Settings (user mobile) imports sounds into this folder, SpringBoard keeps its snooze list here
+chown -R mobile:mobile "/var/jb/Library/Application Support/CustomNotis" 2>/dev/null
+mkdir -p /var/jb/var/mobile/Library/CustomNotis/work && chown -R mobile:mobile /var/jb/var/mobile/Library/CustomNotis
+exit 0
